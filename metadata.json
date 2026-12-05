@@ -1,0 +1,6 @@
+{
+  "name": "LATIHAN GYM ROUP",
+  "description": "Pelacak latihan gym mobile-first untuk Program 5 Hari PPLUL (Push Pull Legs Upper Lower) lengkap dengan rest timer otomatis, konverter video ke GIF lokal, dan panduan teknik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
